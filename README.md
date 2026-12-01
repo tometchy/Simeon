@@ -10,12 +10,49 @@ Aktualne wydania: [PDF](https://tometchy.github.io/Simeon/build/pdf/Charles-Sime
 
 ## Audiobook – pobierz MP3
 
-Polska wersja audio książki, wygenerowana za pomocą syntezy mowy. Pobierz wszystkie cztery części i odtwarzaj je w kolejności numeracji.
+Polska wersja audio książki. Odtwarzaj pliki według numeracji.
 
-- [Pobierz część 1 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-001.mp3)
-- [Pobierz część 2 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-002.mp3)
-- [Pobierz część 3 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-003.mp3)
-- [Pobierz część 4 (MP3, 11,6 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-004.mp3)
+### Wersja Edge
+
+- [001-chapter-01-przedmowa (3.3 MB)](audiobook/edge/001-chapter-01-przedmowa.mp3?raw=true)
+- [002-chapter-02-rozdzial-01-rodzina-i-szkola (11.7 MB)](audiobook/edge/002-chapter-02-rozdzial-01-rodzina-i-szkola.mp3?raw=true)
+- [003-chapter-03-rozdzial-02 (11.7 MB)](audiobook/edge/003-chapter-03-rozdzial-02.mp3?raw=true)
+- [004-chapter-04-rozdzial-03 (15.9 MB)](audiobook/edge/004-chapter-04-rozdzial-03.mp3?raw=true)
+- [005-chapter-05-rozdzial-04 (19.5 MB)](audiobook/edge/005-chapter-05-rozdzial-04.mp3?raw=true)
+- [006-chapter-06-rozdzial-05 (16.5 MB)](audiobook/edge/006-chapter-06-rozdzial-05.mp3?raw=true)
+- [007-chapter-07-rozdzial-06 (15.0 MB)](audiobook/edge/007-chapter-07-rozdzial-06.mp3?raw=true)
+- [008-chapter-08-rozdzial-07 (20.8 MB)](audiobook/edge/008-chapter-08-rozdzial-07.mp3?raw=true)
+- [009-chapter-09-rozdzial-08 (18.6 MB)](audiobook/edge/009-chapter-09-rozdzial-08.mp3?raw=true)
+- [010-chapter-10-rozdzial-09 (21.3 MB)](audiobook/edge/010-chapter-10-rozdzial-09.mp3?raw=true)
+- [011-chapter-11-rozdzial-10 (16.3 MB)](audiobook/edge/011-chapter-11-rozdzial-10.mp3?raw=true)
+- [012-chapter-12-rozdzial-11 (13.6 MB)](audiobook/edge/012-chapter-12-rozdzial-11.mp3?raw=true)
+- [013-chapter-13-rozdzial-12 (16.1 MB)](audiobook/edge/013-chapter-13-rozdzial-12.mp3?raw=true)
+- [014-chapter-14-rozdzial-13 (12.5 MB)](audiobook/edge/014-chapter-14-rozdzial-13.mp3?raw=true)
+- [015-chapter-15-rozdzial-14 (22.2 MB)](audiobook/edge/015-chapter-15-rozdzial-14.mp3?raw=true)
+- [016-chapter-16-rozdzial-15 (19.7 MB)](audiobook/edge/016-chapter-16-rozdzial-15.mp3?raw=true)
+- [017-chapter-17-rozdzial-16 (10.2 MB)](audiobook/edge/017-chapter-17-rozdzial-16.mp3?raw=true)
+- [018-chapter-18-rozdzial-17 (14.2 MB)](audiobook/edge/018-chapter-18-rozdzial-17.mp3?raw=true)
+
+### Wersja Piper
+
+- [001-chapter-01-przedmowa (3.4 MB)](audiobook/piper/001-chapter-01-przedmowa.mp3?raw=true)
+- [002-chapter-02-rozdzial-01-rodzina-i-szkola (12.2 MB)](audiobook/piper/002-chapter-02-rozdzial-01-rodzina-i-szkola.mp3?raw=true)
+- [003-chapter-03-rozdzial-02 (12.1 MB)](audiobook/piper/003-chapter-03-rozdzial-02.mp3?raw=true)
+- [004-chapter-04-rozdzial-03 (16.5 MB)](audiobook/piper/004-chapter-04-rozdzial-03.mp3?raw=true)
+- [005-chapter-05-rozdzial-04 (20.0 MB)](audiobook/piper/005-chapter-05-rozdzial-04.mp3?raw=true)
+- [006-chapter-06-rozdzial-05 (17.0 MB)](audiobook/piper/006-chapter-06-rozdzial-05.mp3?raw=true)
+- [007-chapter-07-rozdzial-06 (15.5 MB)](audiobook/piper/007-chapter-07-rozdzial-06.mp3?raw=true)
+- [008-chapter-08-rozdzial-07 (22.6 MB)](audiobook/piper/008-chapter-08-rozdzial-07.mp3?raw=true)
+- [009-chapter-09-rozdzial-08 (19.5 MB)](audiobook/piper/009-chapter-09-rozdzial-08.mp3?raw=true)
+- [010-chapter-10-rozdzial-09 (22.3 MB)](audiobook/piper/010-chapter-10-rozdzial-09.mp3?raw=true)
+- [011-chapter-11-rozdzial-10 (17.1 MB)](audiobook/piper/011-chapter-11-rozdzial-10.mp3?raw=true)
+- [012-chapter-12-rozdzial-11 (14.3 MB)](audiobook/piper/012-chapter-12-rozdzial-11.mp3?raw=true)
+- [013-chapter-13-rozdzial-12 (16.7 MB)](audiobook/piper/013-chapter-13-rozdzial-12.mp3?raw=true)
+- [014-chapter-14-rozdzial-13 (13.5 MB)](audiobook/piper/014-chapter-14-rozdzial-13.mp3?raw=true)
+- [015-chapter-15-rozdzial-14 (23.4 MB)](audiobook/piper/015-chapter-15-rozdzial-14.mp3?raw=true)
+- [016-chapter-16-rozdzial-15 (20.4 MB)](audiobook/piper/016-chapter-16-rozdzial-15.mp3?raw=true)
+- [017-chapter-17-rozdzial-16 (10.8 MB)](audiobook/piper/017-chapter-17-rozdzial-16.mp3?raw=true)
+- [018-chapter-18-rozdzial-17 (15.0 MB)](audiobook/piper/018-chapter-18-rozdzial-17.mp3?raw=true)
 
 ## Oryginał
 
