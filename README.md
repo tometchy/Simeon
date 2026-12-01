@@ -8,6 +8,15 @@ Repozytorium do tłumaczenia książki **Charles Simeon** autorstwa **H. C. G. M
 
 Aktualne wydania: [PDF](https://tometchy.github.io/Simeon/build/pdf/Charles-Simeon-H-C-G-Moule.pdf), [EPUB](https://tometchy.github.io/Simeon/build/epub/Charles-Simeon-H-C-G-Moule.epub), [DOCX](https://tometchy.github.io/Simeon/build/docx/Charles-Simeon-H-C-G-Moule.docx), [HTML](https://tometchy.github.io/Simeon/), [porównywarka PDF](https://tometchy.github.io/Simeon/compare.html).
 
+## Audiobook – pobierz MP3
+
+Polska wersja audio książki, wygenerowana za pomocą syntezy mowy. Pobierz wszystkie cztery części i odtwarzaj je w kolejności numeracji.
+
+- [Pobierz część 1 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-001.mp3)
+- [Pobierz część 2 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-002.mp3)
+- [Pobierz część 3 (MP3, 89,1 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-003.mp3)
+- [Pobierz część 4 (MP3, 11,6 MB)](https://github.com/tometchy/Simeon/raw/refs/heads/master/charles-simeon-audio-edge/charles-simeon-edge-part-004.mp3)
+
 ## Oryginał
 
 - Tytuł: *Charles Simeon*.
